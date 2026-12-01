@@ -6,73 +6,73 @@
       "source": "git",
       "role": "supervisor",
       "url": "https://github.com/desirecore-agent/ft-marketing-lead.git",
-      "ref": "bbeb37d3303670bd5bd6705968ec07ae861017fd"
+      "ref": "2bcb5ff1332da80a65c3bf4a05fdc034a00fdadd"
     },
     "ft-email-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-email-specialist.git",
-      "ref": "b213628bfb9b61945172259cf988cc26f4c38949"
+      "ref": "05303e8d1e32aea75ea2354f3d9820fc6d128453"
     },
     "ft-search-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-search-specialist.git",
-      "ref": "1a34dbc054e6935ee4dd6346e42c8901ff485e19"
+      "ref": "fc974cf195351baf04ea1f7052efd28f83748428"
     },
     "ft-social-researcher": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-social-researcher.git",
-      "ref": "4d4e13a2ab17391ea27c4cfe50fb9ce0f09278e5"
+      "ref": "3f8bd8bcf8b8b052091b8eab8d2f7823bdeac74d"
     },
     "ft-social-operator": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-social-operator.git",
-      "ref": "d3886296bbf4d42a7d277de0d7428f2e97f58552"
+      "ref": "c1f839863be3de95d99ea1fe48478ca78ceb2b22"
     },
     "ft-customs-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-customs-specialist.git",
-      "ref": "703adcf6a4fc23a1c2905077fa7c8afc2faccbcf"
+      "ref": "bd2bddcbaa37cdaa46f70eecb6654e0bc40560f2"
     },
     "ft-ads-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-ads-specialist.git",
-      "ref": "0ec25d91f0af91e69de16804c29a0ad0083e66a4"
+      "ref": "14b1c872b8dbee37130cf285c9b47c872567678f"
     },
     "ft-due-diligence": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-due-diligence.git",
-      "ref": "58996d74a71d60ad990eb6bfa968b34c7ca8483f"
+      "ref": "afaee15c12eaa8a6e4204f34b7ed0e906d8d5126"
     },
     "ft-document-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-document-specialist.git",
-      "ref": "70d19a709cc8739587cd6fb63b54a1933bb41a67"
+      "ref": "e4a08442c4fc953f7d2cb104532007ada23f3180"
     },
     "ft-sourcing-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-sourcing-specialist.git",
-      "ref": "96e7d28e6d9e4f0f707b2e3b16a815909a33b322"
+      "ref": "c4830d61e641520a63725c308c5066edb3ea63f0"
     },
     "ft-image-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-image-specialist.git",
-      "ref": "5709b28b72cde8da416efb3e1a9a6319f8116b37"
+      "ref": "67b66ab50c5ee5efea17b23fb9debda22406c4ec"
     },
     "ft-site-specialist": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-site-specialist.git",
-      "ref": "c0131f3e459d7af5971cf320f1a31d00153eab27"
+      "ref": "9ba833acc6b9af2620f760bbf4abd5deaae481dc"
     }
   }
 }
