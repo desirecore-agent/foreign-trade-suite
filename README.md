@@ -1,6 +1,6 @@
 # Foreign Trade Marketing and Operations Suite
 
-Version 0.1.1, controlled pilot: twelve roles and fourteen independently authored work skills for search and LinkedIn prospect research, content and email drafts, authorized controlled outreach, and due diligence, documents, sourcing, images and website support. It does not promise exhaustive discovery of every manufacturer.
+Version 0.1.2, controlled pilot: twelve roles and fourteen independently authored work skills for search and LinkedIn prospect research, content and email drafts, authorized controlled outreach, and due diligence, documents, sourcing, images and website support. It does not promise exhaustive discovery of every manufacturer.
 
 Install this team through the official DesireCore Market with client 10.0.211+. Review and approve rules and roster through the normal UI, verify the shared work directory and member skills, then configure your own model route and channel accounts. Members default to nested display under the lead; explicit user preferences take priority. Read shared/rules.md. Copy empty shared/templates only on first needed use into private trade-data under the effective workspace; never overwrite existing data or commit workspace records.
 
@@ -17,3 +17,5 @@ MIT covers only authored package content. External platforms, models, data, soft
 [中文说明](README.zh-CN.md)
 
 Team installation requires released 10.0.211 or newer: released 203 rejects full-SHA member declarations. The development source installation check is separate from release-code compatibility and signed-binary acceptance; see [sanitized installation provenance](validation/install-check.v1.json).
+
+The lead hands browser research to a role conversation with the required tools. Search records the difference between a map pin and an identified business. Social operations reconcile interrupted submissions and check task progress eligibility on clients that expose it. Returning to historical topics and completing tasks across runs depend on the installed client. Older clients retain the original task and report the available next action.
