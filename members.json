@@ -6,7 +6,7 @@
       "source": "git",
       "role": "supervisor",
       "url": "https://github.com/desirecore-agent/ft-marketing-lead.git",
-      "ref": "2bcb5ff1332da80a65c3bf4a05fdc034a00fdadd"
+      "ref": "e06624a33472c2f603eb5c35cd2101c67592a878"
     },
     "ft-email-specialist": {
       "source": "git",
@@ -18,7 +18,7 @@
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-search-specialist.git",
-      "ref": "fc974cf195351baf04ea1f7052efd28f83748428"
+      "ref": "3f4d3960376dba921584ddc147d23ffcffb1a3b7"
     },
     "ft-social-researcher": {
       "source": "git",
@@ -30,7 +30,7 @@
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-social-operator.git",
-      "ref": "c1f839863be3de95d99ea1fe48478ca78ceb2b22"
+      "ref": "d1f2cf653e7b826278525ba5f472a07f5e0568b5"
     },
     "ft-customs-specialist": {
       "source": "git",
