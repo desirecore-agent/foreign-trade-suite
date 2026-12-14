@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+The lead retains ownership of private tasks and verifies the final status after handoff. Search and social research use the current external browser tool schema and can read independent public pages in parallel. Existing permissions and approval requirements still apply.
+
 ## 0.1.2
 
 The lead hands browser research to a role conversation with the required tools. Search records the difference between a map pin and an identified business. Social operations reconcile interrupted submissions and check task progress eligibility on clients that expose it. Returning to historical topics and completing tasks across runs depend on the installed client. Older clients retain the original task and report the available next action.
