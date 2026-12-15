@@ -2,15 +2,15 @@
   "$schema": "agentfs/v1/team-members-lock",
   "lockfileVersion": 1,
   "teamId": "foreign-trade-suite",
-  "resolvedAt": "2026-12-14T05:49:07Z",
+  "resolvedAt": "2026-12-15T17:40:29Z",
   "agents": {
     "ft-marketing-lead": {
       "source": "git",
       "role": "supervisor",
       "url": "https://github.com/desirecore-agent/ft-marketing-lead.git",
-      "commit": "9e82f85db7f255acfca59f3a28f4fbafb6100476",
-      "version": "0.1.3",
-      "syncedAt": "2026-12-14T05:49:07Z"
+      "commit": "a00d1664fff5bde0e3254f9dff39d7b07b317566",
+      "version": "0.1.4",
+      "syncedAt": "2026-12-15T17:40:29Z"
     },
     "ft-email-specialist": {
       "source": "git",
@@ -24,17 +24,17 @@
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-search-specialist.git",
-      "commit": "bdc62fa2347ab044b67da86ecaff303b5a7c3e88",
-      "version": "0.1.3",
-      "syncedAt": "2026-12-14T05:49:07Z"
+      "commit": "a149d1f08db6647754c53426e22238c7ab8784c5",
+      "version": "0.1.4",
+      "syncedAt": "2026-12-15T17:40:29Z"
     },
     "ft-social-researcher": {
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-social-researcher.git",
-      "commit": "e9a865dc2fa53d1076e3d4b4566516380de5b883",
-      "version": "0.1.3",
-      "syncedAt": "2026-12-14T05:49:07Z"
+      "commit": "6433bd5bd589739756695565b8f9fb4a392c0f94",
+      "version": "0.1.4",
+      "syncedAt": "2026-12-15T17:40:29Z"
     },
     "ft-social-operator": {
       "source": "git",
@@ -48,9 +48,9 @@
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-customs-specialist.git",
-      "commit": "bd2bddcbaa37cdaa46f70eecb6654e0bc40560f2",
-      "version": "0.1.1",
-      "syncedAt": "2026-12-01T16:18:48.844Z"
+      "commit": "8f374de978fb4c98355a31f698cd613722f4ddd3",
+      "version": "0.1.4",
+      "syncedAt": "2026-12-15T17:40:29Z"
     },
     "ft-ads-specialist": {
       "source": "git",
@@ -72,9 +72,9 @@
       "source": "git",
       "role": "member",
       "url": "https://github.com/desirecore-agent/ft-document-specialist.git",
-      "commit": "e4a08442c4fc953f7d2cb104532007ada23f3180",
-      "version": "0.1.1",
-      "syncedAt": "2026-12-01T16:18:48.844Z"
+      "commit": "44e7c67e077459db04460401d6d189dce28c329a",
+      "version": "0.1.4",
+      "syncedAt": "2026-12-15T17:40:29Z"
     },
     "ft-sourcing-specialist": {
       "source": "git",
@@ -99,6 +99,14 @@
       "commit": "9ba833acc6b9af2620f760bbf4abd5deaae481dc",
       "version": "0.1.1",
       "syncedAt": "2026-12-01T16:18:48.844Z"
+    },
+    "ft-customs-declaration": {
+      "source": "git",
+      "role": "member",
+      "url": "https://github.com/desirecore-agent/ft-customs-declaration.git",
+      "commit": "51d20f33017ed27dda68139c26dce7217674b82d",
+      "version": "0.1.4",
+      "syncedAt": "2026-12-15T17:40:29Z"
     }
   }
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+The new customs declaration specialist checks documents, classification evidence, compliance and simulated receipts offline. The trade data specialist continues to research prospects. With explicit authorization, inspect blank official forms or estimate personal postal tax in an external browser. Users sign in themselves. No parcel lookup, saving, uploading, signing, filing or payment. A postal estimate does not establish enterprise filing capability. Research roles pause at login and verification challenges and limit returned data to the requested fields.
+
 ## 0.1.3
 
 The lead retains ownership of private tasks and verifies the final status after handoff. Search and social research use the current external browser tool schema and can read independent public pages in parallel. Existing permissions and approval requirements still apply.
