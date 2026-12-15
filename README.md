@@ -1,6 +1,6 @@
 # Foreign Trade Marketing and Operations Suite
 
-Version 0.1.3, controlled pilot: twelve roles and fourteen independently authored work skills for search and LinkedIn prospect research, content and email drafts, authorized controlled outreach, and due diligence, documents, sourcing, images and website support. It does not promise exhaustive discovery of every manufacturer.
+Version 0.1.4, controlled pilot: thirteen roles and twenty independently authored work skills for search and LinkedIn prospect research, content and email drafts, authorized controlled outreach, and due diligence, documents, sourcing, images and website support. It does not promise exhaustive discovery of every manufacturer.
 
 Install this team through the official DesireCore Market with client 10.0.211+. Review and approve rules and roster through the normal UI, verify the shared work directory and member skills, then configure your own model route and channel accounts. Members default to nested display under the lead; explicit user preferences take priority. Read shared/rules.md. Copy empty shared/templates only on first needed use into private trade-data under the effective workspace; never overwrite existing data or commit workspace records.
 
@@ -21,3 +21,5 @@ Team installation requires released 10.0.211 or newer: released 203 rejects full
 The lead hands browser research to a role conversation with the required tools. Search records the difference between a map pin and an identified business. Social operations reconcile interrupted submissions and check task progress eligibility on clients that expose it. Returning to historical topics and completing tasks across runs depend on the installed client. Older clients retain the original task and report the available next action.
 
 The lead retains ownership of private tasks and verifies the final status after handoff. Search and social research use the current external browser tool schema and can read independent public pages in parallel. Existing permissions and approval requirements still apply.
+
+The new customs declaration specialist checks documents, classification evidence, compliance and simulated receipts offline. The trade data specialist continues to research prospects. With explicit authorization, inspect blank official forms or estimate personal postal tax in an external browser. Users sign in themselves. No parcel lookup, saving, uploading, signing, filing or payment. A postal estimate does not establish enterprise filing capability.
