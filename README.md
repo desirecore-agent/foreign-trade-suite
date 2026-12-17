@@ -1,6 +1,8 @@
 # Foreign Trade Marketing and Operations Suite
 
-Version 0.1.4, controlled pilot: thirteen roles and twenty independently authored work skills for search and LinkedIn prospect research, content and email drafts, authorized controlled outreach, and due diligence, documents, sourcing, images and website support. It does not promise exhaustive discovery of every manufacturer.
+[User guide and design notes in Chinese](GUIDE.zh-CN.md) · Setup, sample prompts, handoffs and limits for all 13 roles.
+
+Version 0.1.5, controlled pilot: thirteen roles and twenty independently authored work skills for search and LinkedIn prospect research, content and email drafts, authorized controlled outreach, and due diligence, documents, sourcing, images and website support. It does not promise exhaustive discovery of every manufacturer.
 
 Install this team through the official DesireCore Market with client 10.0.211+. Review and approve rules and roster through the normal UI, verify the shared work directory and member skills, then configure your own model route and channel accounts. Members default to nested display under the lead; explicit user preferences take priority. Read shared/rules.md. Copy empty shared/templates only on first needed use into private trade-data under the effective workspace; never overwrite existing data or commit workspace records.
 
