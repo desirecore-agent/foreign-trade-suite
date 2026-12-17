@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+Refresh all thirteen role greetings and examples. Clarify external browser handoffs, email stop requests and receipt checks. Include a Chinese user guide with role-specific design notes. The minimum client version and approval requirements are unchanged.
+
 ## 0.1.4
 
 The new customs declaration specialist checks documents, classification evidence, compliance and simulated receipts offline. The trade data specialist continues to research prospects. With explicit authorization, inspect blank official forms or estimate personal postal tax in an external browser. Users sign in themselves. No parcel lookup, saving, uploading, signing, filing or payment. A postal estimate does not establish enterprise filing capability. Research roles pause at login and verification challenges and limit returned data to the requested fields.
